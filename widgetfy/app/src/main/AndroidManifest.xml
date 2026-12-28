@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required to query / launch the launcher -->
+    <queries>
+        <package android:name="com.android.launcher" />
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:description="@string/module_description"
+        android:icon="@drawable/ic_launcher_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WidgetBlur">
+
+        <!-- Classic Xposed API metadata -->
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposeddescription"
+            android:resource="@string/module_description" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="82" />
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposed_scope" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.WidgetBlur">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            Read-only state bridge for the hooked launcher process. Exported without a
+            permission on purpose: the launcher must be able to query the On/Off state
+            even when it cannot read this app's SharedPreferences (SELinux) and even on
+            devices without root (where setprop is not permitted).
+        -->
+        <provider
+            android:name=".BlurStateProvider"
+            android:authorities="com.custom.widgetblur.state"
+            android:enabled="true"
+            android:exported="true" />
+    </application>
+
+</manifest>

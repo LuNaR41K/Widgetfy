@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widgetfy</string>
+    <string name="module_description">Applies the native ColorOS 17 material blur to the background panel of every stock and third-party home-screen widget, with automatic light/dark theme adaptation.</string>
+
+    <string name="screen_title">Widgetfy</string>
+
+    <string name="action_restart_launcher">Restart launcher</string>
+
+    <string name="status_root_checking">Checking</string>
+    <string name="status_root_granted">Root</string>
+    <string name="status_root_denied">No root</string>
+
+    <string name="msg_launcher_restarted">Launcher restarted</string>
+    <string name="msg_root_required">Root is required for this action</string>
+    <string name="msg_failed">Command failed: %1$s</string>
+
+    <string name="section_flux_theme">Flux theme</string>
+    <string name="flux_theme_dark">Dark</string>
+    <string name="flux_theme_light">Light</string>
+    <string name="flux_theme_adaptive">Adaptive</string>
+
+    <string name="section_glass_theme">Blur theme</string>
+    <string name="style_title">Widget style</string>
+    <string name="style_stock">Original</string>
+    <string name="style_blur">Blur</string>
+    <string name="style_flux">Flux</string>
+    <string name="tint_title">Tint</string>
+    <string name="tint_on">Uses the selected theme</string>
+    <string name="tint_off">Just blur the wallpaper</string>
+    <string name="sync_title">Icon colors</string>
+    <string name="sync_desc">For text and symbols</string>
+    <string name="auto_desc">Follows the launcher icon theme.</string>
+    <string name="flux_desc">Solid background from the icon palette.</string>
+    <string name="apply_hint">Restart the launcher to apply changes.</string>
+    <string name="early_title">Early version of Widgetfy</string>
+    <string name="early_text">This version is still in development. You may encounter bugs, unfinished features, unstable widgets and launcher crashes.</string>
+    <string name="early_hide">Do not show this warning again</string>
+    <string name="early_accept">I understand</string>
+    <string name="wallpaper_fallback">Preview uses wallpaper colors</string>
+</resources>

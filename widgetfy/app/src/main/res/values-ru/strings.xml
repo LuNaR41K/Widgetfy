@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widgetfy</string>
+    <string name="module_description">Применяет нативный материал размытия ColorOS 17 к фону всех стандартных и сторонних виджетов на главном экране с автоматической адаптацией к светлой и тёмной теме.</string>
+
+    <string name="screen_title">Widgetfy</string>
+
+    <string name="action_restart_launcher">Перезапустить лаунчер</string>
+
+    <string name="status_root_checking">Проверка</string>
+    <string name="status_root_granted">Root</string>
+    <string name="status_root_denied">Нет root</string>
+
+    <string name="msg_launcher_restarted">Лаунчер перезапущен</string>
+    <string name="msg_root_required">Для этого действия необходим root</string>
+    <string name="msg_failed">Команда не выполнена: %1$s</string>
+
+    <string name="section_flux_theme">Тема Flux</string>
+    <string name="flux_theme_dark">Тёмная</string>
+    <string name="flux_theme_light">Светлая</string>
+    <string name="flux_theme_adaptive">Авто</string>
+
+    <string name="section_glass_theme">Тема размытия</string>
+    <string name="style_title">Стиль виджетов</string>
+    <string name="style_stock">Исходный</string>
+    <string name="style_blur">Блюр</string>
+    <string name="style_flux">Flux</string>
+    <string name="tint_title">Тонировка</string>
+    <string name="tint_on">Оттенок выбранной темы</string>
+    <string name="tint_off">Только размытие обоев</string>
+    <string name="sync_title">Цвета иконок</string>
+    <string name="sync_desc">Для текста и значков</string>
+    <string name="auto_desc">Фон и детали следуют теме иконок лаунчера.</string>
+    <string name="flux_desc">Сплошной фон из палитры иконок.</string>
+    <string name="apply_hint">Чтобы применить изменения, перезапустите лаунчер.</string>
+    <string name="early_title">Ранняя версия Widgetfy</string>
+    <string name="early_text">В этой версии ещё много недоработок. Возможны ошибки, нестабильная работа виджетов и сбои лаунчера.</string>
+    <string name="early_hide">Не показывать данное предупреждение снова</string>
+    <string name="early_accept">Я понимаю</string>
+    <string name="wallpaper_fallback">В примере использованы цвета обоев</string>
+</resources>
