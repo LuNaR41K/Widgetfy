@@ -28,4 +28,4 @@ An Xposed module for ColorOS 17 that completely overhauls system widgets by intr
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0 — see the LICENSE file for details.
+This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.
