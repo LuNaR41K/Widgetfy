@@ -1,5 +1,5 @@
 > [!WARNING]
-> This module is currently in an **early stage of development** and may contain bugs, glitches, and unfinished features. **Use it at your own risk.**
+> This module is currently in an **early stage of development** and may contain bugs, glitches, and unfinished features. Developed with **GPT-6.3 Astra**. **Use it at your own risk.**
 
 # Widgetfy - Make widgets great again!
 An Xposed module for ColorOS 17 that completely overhauls system widgets by introducing new Flux and Glass styles, blur effects, and icon color sync.
